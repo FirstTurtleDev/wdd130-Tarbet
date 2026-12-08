@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    background: #f4f1e8;
+    color: #17382c;
+    font: 1rem/1.5 Arial, sans-serif;
+}
+
+h1, h2 {
+    font-family: Georgia, serif;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.site-header, .site-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem clamp(1rem, 4vw, 3rem);
+    background: #17382c;
+    color: #f4f1e8;
+}
+
+.logo {
+    display: block;
+    width: min(100%, 15rem);
+    padding: .25rem;
+    background: #f4f1e8;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem 1rem;
+}
+
+nav a {
+    color: inherit;
+}
+
+main {
+    max-width: 65rem;
+    margin: auto;
+    padding: 1rem;
+}
+
+.hero {
+    display: grid;
+    align-items: end;
+}
+
+.hero > * {
+    grid-area: 1 / 1;
+}
+
+.hero img {
+    width: 100%;
+    min-height: 16rem;
+    object-fit: cover;
+}
+
+.hero-text {
+    z-index: 1;
+    padding: 1rem;
+    background: #17382ce8;
+    color: #f4f1e8;
+}
+
+.hero-text h1 {
+    margin: 0 0 .5rem;
+}
+
+.hero-text a {
+    display: inline-block;
+    padding: .4rem .8rem;
+    background: #c5a46d;
+    color: #17382c;
+}
+
+.welcome {
+    max-width: 40rem;
+    margin: 2rem auto;
+    text-align: center;
+}
+
+.guides {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.guides section {
+    padding: 1rem;
+    border: 1px solid #c5a46d;
+}
