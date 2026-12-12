@@ -5,7 +5,8 @@ body {
     font: 1rem/1.5 Arial, sans-serif;
 }
 
-h1, h2 {
+h1,
+h2 {
     font-family: Georgia, serif;
 }
 
@@ -15,7 +16,8 @@ img {
     height: auto;
 }
 
-.site-header, .site-footer {
+.site-header,
+.site-footer {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -54,7 +56,7 @@ main {
     align-items: end;
 }
 
-.hero > * {
+.hero>* {
     grid-area: 1 / 1;
 }
 
@@ -98,4 +100,26 @@ main {
 .guides section {
     padding: 1rem;
     border: 1px solid #c5a46d;
+}
+
+.basics-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 0 auto;
+    align-items: center;
+    gap: 1rem;
+}
+
+.basics-info img {
+    margin: 0 auto;
+    height: 50%;
+    height: 100%;
+    border: #c5a46d 1px solid;
+}
+
+
+
+.basics-info p {
+    border: #c5a46d 1px solid;
+    padding: 1rem;
 }
